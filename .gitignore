@@ -16,3 +16,6 @@ Screenshot*.png
 # local backups (2026-08-19 front-door rebuild)
 .bak-*/
 *.bak*
+
+# Internal working notes, never published
+CLAUDE.md
