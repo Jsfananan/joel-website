@@ -115,6 +115,9 @@
     .sign{margin-top:18px;font-size:.98rem;color:var(--muted);text-align:center}
     .sign span{font-family:'Roboto Slab',Georgia,serif;font-weight:600;color:var(--navy)}
 
+    .jump{display:none}
+    html{scroll-behavior:smooth}
+    #subscribe{scroll-margin-top:16px}
     .call{display:none}
     .unlocked .call{display:block}
     .call{margin-top:22px;background:var(--white);border:1px solid var(--line);border-radius:16px;padding:18px 20px;text-align:left}
@@ -183,6 +186,7 @@
       .speaker{display:none}
       main{grid-template-columns:1fr;grid-template-areas:"greet" "free" "form";padding:10px 18px 44px;row-gap:22px}
       .greet{text-align:center}
+      .jump{display:flex;max-width:340px;margin:20px auto 0}
       .lede{margin:0 auto}
       .free{display:block;text-align:center}
       .cover{width:210px;margin:0 auto 22px}
@@ -219,6 +223,9 @@
       <span class="chip">Thanks for tuning in</span>
       <h1>Use AI for research without handing it your judgment.</h1>
       <p class="lede"><strong>The Gemini Notebook Leader's Playbook</strong> is a free 36-page guide to how I put Google's research tool (formerly NotebookLM) to work on real research. Subscribe to Leadership in Change below and it's yours.</p>
+      <a class="btn jump" href="#subscribe" data-jump>Get the free PDF
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="M6 13l6 6 6-6"/></svg>
+      </a>
     </div>
 
     <section class="free in d3" aria-label="The free playbook">
@@ -234,7 +241,7 @@
       <p class="meta">36-page PDF · free when you subscribe</p>
     </section>
 
-    <div class="form in d4">
+    <div class="form in d4" id="subscribe">
       <div class="card">
         <div class="signup">
           <p class="stepl"><span>1</span>Subscribe free</p>
@@ -313,6 +320,10 @@
       });
       cover.addEventListener('mouseleave', function () { img.style.transform = ''; });
     }
+
+    document.querySelector('[data-jump]').addEventListener('click', function () {
+      if (window.gtag) gtag('event', 'jump_to_signup_click', { lead_source: LEAD, lead_campaign: campaign });
+    });
 
     document.querySelector('[data-call]').addEventListener('click', function () {
       if (window.gtag) gtag('event', 'book_call_click', { lead_source: LEAD, lead_campaign: campaign });
