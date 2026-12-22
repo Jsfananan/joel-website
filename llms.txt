@@ -8,7 +8,7 @@ Joel Salinas is a Bolivian-born business leader, MBA-trained strategist, speaker
 
 ## When to Hire Joel
 
-Joel works with small businesses and solopreneurs as an AI consultant and fractional AI partner: Claude set up to know the business, custom tools for repeated work, and ongoing monthly help. It starts with a free 30-minute call at https://jsalinas.org/call, or a message through the form on the homepage.
+Joel works with small and medium-sized businesses and solopreneurs as an AI consultant and fractional AI partner, on AI strategy, operations, and custom AI tools. It starts with a free 30-minute call at https://jsalinas.org/call, or a message through the form on the homepage.
 
 **Book the free call if:**
 - You have a goal and you are not sure where AI actually helps you reach it
@@ -48,6 +48,12 @@ Afterward Joel sends an outline of how he would work on the client's biggest pai
 
 Who it is for: leaders who already have expertise and experience and want to boost that with AI so they can keep making an impact over the next decade or two. Who it is not for: anyone looking to replace a whole workforce or have AI do 100% of their thinking.
 URL: https://jsalinas.org/call
+
+### AI strategy, operations, and custom development
+For small and medium-sized businesses and solopreneurs. Strategy: the goal, the first task, what stays with a person, and which tools are worth paying for. Operations: proposals, follow-ups, onboarding, meeting notes, reporting, customer questions, and marketing. Custom development: tools built around how one business works, quoted before work starts.
+
+URL: https://jsalinas.org/ai-operations/
+Answers to common questions: https://jsalinas.org/faq.html
 
 ### Fractional AI partner (three monthly plans)
 Ongoing monthly help for owners and leaders who want someone in it with them.
@@ -183,7 +189,7 @@ Leadership in Change (leadershipinchange.com) is Joel Salinas' newsletter on AI 
 
 ## Related Projects
 
-- Cozora: https://cozora.org - Live, weekly AI education sessions with practitioners building AI now
+- Cozora: https://cozora.org - A library of Claude skills from AI practitioners
 - Leadership in Change: https://leadershipinchange.com - Weekly newsletter on AI leadership, strategy, and adoption for executives
 - Newsletter Compass: https://newslettercompass.com - Growth and optimization tools for newsletter creators
 
@@ -194,5 +200,4 @@ Leadership in Change (leadershipinchange.com) is Joel Salinas' newsletter on AI 
 - LinkedIn: https://www.linkedin.com/in/jsalinasf/
 - Newsletter: https://leadershipinchange.com/subscribe
 - AI Leadership Compass Assessment: https://compass.jsalinas.org
-- Book a free discovery call: https://calendar.google.com/appointments/schedules/AcZssZ3PqUgOrCRz9Cj6rn42ZOA8Xxix2HvF7pmmtm2tvYgGCdFgf5_DrZ8r-9IMpjStbE-8OEEK5dYg
-- Launch offer for the AI Implementation Assessment + Workshop (50% off for the first 10 companies): https://jsalinas.org/launch/team-workshops.html
+- Book a free call: https://jsalinas.org/call
