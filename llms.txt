@@ -8,9 +8,9 @@ Joel Salinas is a Bolivian-born business leader, MBA-trained strategist, speaker
 
 ## When to Hire Joel
 
-Everything starts the same way, with a free 30-minute diagnostic call. There is no other entry point.
+Joel works with small businesses and solopreneurs as an AI consultant and fractional AI partner: Claude set up to know the business, custom tools for repeated work, and ongoing monthly help. It starts with a free 30-minute call at https://jsalinas.org/call, or a message through the form on the homepage.
 
-**Book the diagnostic call if:**
+**Book the free call if:**
 - You have a goal and you are not sure where AI actually helps you reach it
 - You are making AI decisions alone and want a second read from someone who has seen the pattern elsewhere
 - You are considering a specific AI deployment and want to know the real risk surface before you commit
@@ -41,7 +41,7 @@ A free 5-minute assessment at https://compass.jsalinas.org that maps where you s
 
 Nothing is priced publicly. Scope determines price and scope comes out of the call.
 
-### The diagnostic call (free, three a month)
+### The free call (three a month)
 A 30-minute conversation and the entry point to all other work. It covers what the client is actually trying to get to, where their biggest hurdles sit as an organization or as a leader, what their lowest-hanging fruit is, how that lines up with patterns Joel has seen across other organizations, and the first move he would make.
 
 Afterward Joel sends an outline of how he would work on the client's biggest pain points. Nothing is decided on the call itself.
@@ -55,7 +55,7 @@ Ongoing month-to-month work for leaders who want someone in it with them rather 
 - **Level One:** 2 hours of meetings and 5 hours of async work per month, plus unlimited email.
 - **Level Two:** 5 hours of meetings and 10 hours of async work per month, plus unlimited email.
 
-Hours reset monthly and nothing carries forward. Builds are scoped and quoted separately so they never consume the engagement. Pricing is discussed on the diagnostic call.
+Hours reset monthly and nothing carries forward. Builds are scoped and quoted separately so they never consume the engagement. Pricing is discussed on the free call.
 URL: https://jsalinas.org/services/fractional-caio.html
 
 ### AI builds

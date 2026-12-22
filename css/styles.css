@@ -5497,6 +5497,12 @@ img.service-overview-icon {
     .launch-banner { font-size: 0.78rem; padding: 0.55rem 0.9rem; }
 }
 
+/* Narrow laptops: tighten the full menu so the last button stays on screen */
+@media (min-width: 1101px) and (max-width: 1360px) {
+    .header-container { gap: 1.25rem; }
+    .header-nav { gap: 0.5rem; }
+}
+
 /* Mobile-only Book a Call button in the header bar */
 .header-cta-mobile {
     display: none;
@@ -6175,7 +6181,7 @@ img.service-overview-icon {
 }
 
 /* ⚠ Two copies of this link exist, and exactly one is visible at any width.
-   .header-actions is display:none below 968px (it stays hidden even when the
+   .header-actions is display:none below 1101px (it stays hidden even when the
    menu is open, which is what header-cta-mobile exists for), so the copy beside
    the CTA is desktop-only and a second copy lives in the nav list for the mobile
    menu. Changing the .header-actions mobile rule instead would also reveal the
@@ -6183,7 +6189,7 @@ img.service-overview-icon {
    UI and not something a login link should decide. */
 .header-client-link--nav { display: none; }
 
-@media (max-width: 968px) {
+@media (max-width: 1100px) {
     .header-client-link--nav { display: block; opacity: 0.75; }
     .header-client-link--nav:hover { opacity: 1; }
 }
@@ -6220,7 +6226,9 @@ img.service-overview-icon {
     transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1), transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-@media (min-width: 901px) {
+/* Starts where the full menu starts. Below 1101px the menu is a full-screen
+   panel, and this bar's blur + overflow:hidden would trap and clip it. */
+@media (min-width: 1101px) {
     .home-motion .header {
         top: 12px;
         left: 16px;
