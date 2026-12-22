@@ -50,7 +50,7 @@ Who it is for: leaders who already have expertise and experience and want to boo
 URL: https://jsalinas.org/call
 
 ### AI strategy, operations, and custom development
-For small and medium-sized businesses and solopreneurs. Strategy: the goal, the first task, what stays with a person, and which tools are worth paying for. Operations: proposals, follow-ups, onboarding, meeting notes, reporting, customer questions, and marketing. Custom development: tools built around how one business works, quoted before work starts.
+For small and medium-sized businesses and solopreneurs. Strategy: the goal, the first task, what stays with a person, and which tools are worth paying for. Operations: proposals, follow-ups, onboarding, meeting notes, reporting, customer questions, and marketing. Custom development: tools built around how one business works, quoted before work starts. The client owns the finished tool.
 
 URL: https://jsalinas.org/ai-operations/
 Answers to common questions: https://jsalinas.org/faq.html
