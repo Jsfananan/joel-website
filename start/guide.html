@@ -94,7 +94,7 @@ const date=new Date().toLocaleDateString('en-US',{month:'short',day:'numeric',ye
 $('forLine').innerHTML=(role?`Made for <b>${esc(role)}</b><br>`:'')+(tool?`Uses ${esc(tool)} · `:'')+date;
 $('sub').textContent=`Built from your answers. You want help with ${h.charAt(0).toLowerCase()+h.slice(1)}, so that's where step 1 starts. Three steps over about two weeks.`;
 $('gFrom').textContent=g.from;$('gFromP').textContent=g.fromp;$('gTo').textContent=g.to;$('gToP').textContent=g.top;
-if(wk==='leader')$('footCall').textContent='Leading a larger team? A free diagnostic call: jsalinas.org/call';
+if(wk!=='personal')$('footCall').textContent='Want help setting this up? Book a free call: jsalinas.org/call';
 const st=[[S1[h][0],myPrompt?'Paste this into your AI tool:':'Paste this into your AI tool, filling in the brackets:','Today · 15 min',myPrompt||S1[h][1]],[g.s2[0],'','',null,g.s2[2],g.s2[1]],["Write your one rule","One call you'll never hand to AI, and why. It goes in the box below.",'By day 14']];
 document.getElementById('steps').innerHTML=st.map((s,i)=>`<div class="step"><div class="num">${i+1}</div><div><h3>${s[0]}</h3>${s[1]?`<p>${s[1]}</p>`:''}${s[3]?`<div class="prompt">${esc(s[3])}</div>`:''}${s[4]?`<ol>${s[4].map(x=>`<li>${x}</li>`).join('')}</ol>`:''}</div><div class="when">${s[5]||s[2]}<span class="box"></span></div></div>`).join('');
 $('trackH').textContent=g.track.h;$('track').style.gridTemplateColumns=`repeat(${g.track.cols},1fr)`;

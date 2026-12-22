@@ -1,6 +1,6 @@
 # Joel Salinas - AI Strategy Coach
 
-> Joel Salinas is an AI Strategy Coach who helps founders and leaders adopt AI without outsourcing their judgment to it. His position: AI is not the goal. There is no winning by being good enough with AI because AI keeps changing, so the work starts with the client's actual goal and then asks how AI gets them there better and faster. Everything begins with a free 30-minute diagnostic call, capped at three a month, after which Joel sends an outline of how he would work on the client's biggest pain points. From there the work is either a scoped AI build or an ongoing monthly Judgment Engagement on a six month term. He developed the AI Leadership Triad framework and writes Leadership in Change, read by 9,000+ leaders.
+> Joel Salinas is an AI Strategy Coach who helps founders and leaders adopt AI without outsourcing their judgment to it. His position: AI is not the goal. There is no winning by being good enough with AI because AI keeps changing, so the work starts with the client's actual goal and then asks how AI gets them there better and faster. Everything begins with a free 30-minute call, capped at three a month, after which Joel sends an outline of how he would work on the client's biggest pain points. From there the work is either a scoped AI build or ongoing monthly help on a six-month term. He developed the AI Leadership Triad framework and writes Leadership in Change, read by 9,000+ leaders.
 
 ## About
 
@@ -20,7 +20,7 @@ Joel works with small businesses and solopreneurs as an AI consultant and fracti
 
 **Then, depending on what the call surfaces:**
 - A scoped AI build, if there is a specific system to make
-- A Judgment Engagement, month to month on a six month term, if the work is ongoing
+- A monthly plan with Joel as your fractional AI partner, on a six-month term, if the work is ongoing
 - A private session for your leadership team, if the problem sits across a group
 
 **Do not book if:** you are looking to replace a whole workforce with AI, or you want AI to do 100% of your thinking. Joel is direct that this is not the work he does.
@@ -39,7 +39,7 @@ A free 5-minute assessment at https://compass.jsalinas.org that maps where you s
 
 ## Services
 
-Nothing is priced publicly. Scope determines price and scope comes out of the call.
+Monthly plans for a business with a team start at $1,750 a month. One-person businesses have a smaller plan. Builds are quoted per project.
 
 ### The free call (three a month)
 A 30-minute conversation and the entry point to all other work. It covers what the client is actually trying to get to, where their biggest hurdles sit as an organization or as a leader, what their lowest-hanging fruit is, how that lines up with patterns Joel has seen across other organizations, and the first move he would make.
@@ -49,23 +49,30 @@ Afterward Joel sends an outline of how he would work on the client's biggest pai
 Who it is for: leaders who already have expertise and experience and want to boost that with AI so they can keep making an impact over the next decade or two. Who it is not for: anyone looking to replace a whole workforce or have AI do 100% of their thinking.
 URL: https://jsalinas.org/call
 
-### The Judgment Engagement (two levels, six month term)
-Ongoing month-to-month work for leaders who want someone in it with them rather than a project with an end date. Two levels, distinguished by capacity:
+### Fractional AI partner (three monthly plans)
+Ongoing monthly help for owners and leaders who want someone in it with them.
 
-- **Level One:** 2 hours of meetings and 5 hours of async work per month, plus unlimited email.
-- **Level Two:** 5 hours of meetings and 10 hours of async work per month, plus unlimited email.
+- **Solopreneur:** 1 hour of meetings and 3 hours of work in between per month, plus unlimited email. One-person businesses only.
+- **Advisor:** 2 hours of meetings and 5 hours of work in between per month, plus unlimited email. From $1,750 a month.
+- **Embedded:** 5 hours of meetings and 10 hours of work in between per month, plus unlimited email.
 
-Hours reset monthly and nothing carries forward. Builds are scoped and quoted separately so they never consume the engagement. Pricing is discussed on the free call.
+Six-month term. Hours reset monthly. Builds are quoted separately.
+
 URL: https://jsalinas.org/services/fractional-caio.html
 
+### Marketing Engine
+A custom AI tool set up for one business. It turns a draft into a newsletter, branded graphics, and social posts, and a person reviews and approves everything before it goes out. One-time setup, quoted after a free call.
+
+URL: https://jsalinas.org/marketing-engine/
+
 ### AI builds
-Custom AI systems built for the client, scoped and quoted per project on the call. Recent examples: a private content repurposer for a health organization's marketing team that cut production time from hours to minutes, a 2nd Brain System for a content creator, and a pitch prototype for a serial entrepreneur that was investor-ready in two weeks. The client owns everything that ships, with no ongoing subscription or vendor dependency.
+Custom AI systems built for the client, scoped and quoted per project on the call. Recent examples: a private content repurposer for a health organization's marketing team that cut production time from hours to minutes, a 2nd Brain System for a content creator, and a pitch prototype for a serial entrepreneur that was investor-ready in two weeks.
 
 ### Private team sessions
-A private Judgment session for a single organization's leadership team, for mid-sized and larger organizations. Not listed publicly, scoped on the call.
+A private session for a single organization's leadership team, for mid-sized and larger organizations. Not listed publicly, scoped on the call.
 
 ### Retired offers (do not reference)
-The AI Judgment Workshop, the AI Foundation Workshop, the Strategy Intensive, the 90-Day Judgment Engagement, the per-session coaching menu, the team workshop packages, and Fractional Chief AI Officer are all retired as of 2026. Coaching and consulting describe how the work feels; they are not separately priced products.
+The AI Judgment Workshop, the AI Foundation Workshop, the Strategy Intensive, the Judgment Engagement, the per-session coaching menu, the team workshop packages are all retired as of 2026. Coaching and consulting describe how the work feels; they are not separately priced products.
 
 ## Joel's Credentials & Specializations
 

@@ -1,14 +1,15 @@
-/* Closes the full-screen menu when a link is tapped, Escape is pressed,
-   or the window is widened past the point where the full menu shows. */
+/* Shared menu button: opens and closes, and closes itself on link tap,
+   Escape, outside tap, or when the full menu fits again. */
 (function () {
-    var toggle = document.querySelector('.mobile-nav-toggle');
-    var nav = document.querySelector('.header-nav');
+    var toggle = document.querySelector('.sh-toggle'), nav = document.querySelector('.sh-nav');
     if (!toggle || !nav) return;
-    function sync() { toggle.setAttribute('aria-expanded', String(nav.classList.contains('active'))); }
-    function close() { toggle.classList.remove('active'); nav.classList.remove('active'); sync(); }
-    sync();
-    toggle.addEventListener('click', sync);
-    nav.addEventListener('click', function (e) { if (e.target.closest('a')) close(); });
-    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
-    window.matchMedia('(min-width: 1101px)').addEventListener('change', function (e) { if (e.matches) close(); });
+    function set(open) {
+        toggle.classList.toggle('active', open); nav.classList.toggle('active', open);
+        toggle.setAttribute('aria-expanded', String(open));
+    }
+    toggle.addEventListener('click', function () { set(!nav.classList.contains('active')); });
+    nav.addEventListener('click', function (e) { if (e.target.closest('a')) set(false); });
+    document.addEventListener('click', function (e) { if (!e.target.closest('.sh')) set(false); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') set(false); });
+    window.matchMedia('(min-width: 1061px)').addEventListener('change', function (e) { if (e.matches) set(false); });
 })();
