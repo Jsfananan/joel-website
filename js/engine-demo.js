@@ -8,11 +8,12 @@
     var gear = '<svg viewBox="0 0 200 200" aria-hidden="true"><g fill="currentColor">' + teeth + '</g><circle cx="100" cy="100" r="66" fill="none" stroke="currentColor" stroke-width="22"/><circle cx="100" cy="100" r="20" fill="currentColor"/><g stroke="currentColor" stroke-width="11"><path d="M100 100V40M100 100l52 30M100 100l-52 30"/></g></svg>';
     var shop = 'Maple &amp; Third Bikes';
     var scenes = [
-        ['Your draft', '<div class="eng-doc"><h3 class="in">Why your chain keeps slipping</h3>' +
-            '<p class="in" style="--i:1">Every spring someone rolls in and tells me their bike "just needs a tune-up." Nine times out of ten I look at the chain first.</p>' +
-            '<p class="in" style="--i:2">A chain wears a little every mile. Once it\'s worn it starts chewing up the gears it runs on, and a small fix turns into a big one.</p>' +
-            '<p class="in" style="--i:3">So here\'s how to check yours at home in about a minute.</p>' +
-            '<span class="eng-go in" style="--i:6">Make my marketing</span></div>'],
+        ['Transcript', '<div class="eng-in"><p class="eng-l">Paste your transcript</p><div class="eng-f"><span class="ph">A transcript, an email, or rough notes. Paste it here.</span><i class="car"></i>' +
+            '<div class="tr"><p><b>0:04</b>So every spring somebody rolls in and says, "it just needs a tune-up."</p><p><b>0:11</b>And nine times out of ten, I look at the chain first.</p>' +
+            '<p><b>0:19</b>A chain wears a little every mile, and once it\'s worn it starts chewing up the gears.</p><p><b>0:31</b>You can check yours at home in about a minute. Here\'s how...</p></div>' +
+            '<div class="mn"><span>Cut</span><span>Copy</span><span class="pa">Paste</span></div></div>' +
+            '<div class="eng-act"><span class="eng-go"><u class="a">Generate my marketing</u><u class="b">Generating...</u></span><span class="eng-st"><i>Newsletter</i><i>Graphics</i><i>Social posts</i></span></div>' +
+            '<svg class="eng-cur" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 2.5v17l4.6-4.3 2.9 6.3 3-1.4-2.9-6.2h6.3z" fill="#111827" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/></svg></div>'],
         ['Newsletter', '<div class="eng-mail in"><header>From ' + shop + '<b>Your chain is trying to tell you something</b></header>' +
             '<div class="bk ban in" style="--i:1"><b>Is your chain slipping?</b><em>' + shop + '</em>' + gear + '</div>' +
             '<div class="txt"><p class="in" style="--i:2">When someone tells me their bike just needs a tune-up, I look at the chain first.</p><p class="in" style="--i:3">A worn chain chews up the gears it runs on, so catching it early keeps a small fix small. Here\'s how to check yours in about a minute.</p><span class="cta in" style="--i:4">Check my chain</span></div></div>'],
@@ -31,13 +32,38 @@
             scenes.map(function (s, i) { return '<button type="button" role="tab" id="eng' + n + 't' + i + '" aria-controls="eng' + n + 'p' + i + '">' + s[0] + '<i></i></button>'; }).join('') + '</div><div class="eng-stage">' +
             scenes.map(function (s, i) { return '<div class="eng-sc" role="tabpanel" id="eng' + n + 'p' + i + '" aria-labelledby="eng' + n + 't' + i + '">' + s[1] + '</div>'; }).join('') + '</div></div>';
         var tabs = [].slice.call(h.querySelectorAll('.eng-tabs button')), panes = h.querySelectorAll('.eng-sc'), pp = h.querySelector('.eng-pp'), row = h.querySelector('.eng-tabs');
-        var cur = 0, on = false, seen = false, held = still, t, D = 4600;
-        h.style.setProperty('--d', D + 'ms');
+        var cur = 0, on = false, seen = false, held = still, t, D = 4600, D0 = 10400, tm = [];
+        h.style.setProperty('--d', D + 'ms'); tabs[0].style.setProperty('--d', D0 + 'ms');
+        var inp = h.querySelector('.eng-in'), hand = h.querySelector('.eng-cur');
+        /* First screen: point at the field, right-click, paste, then press the button. */
+        function at(el, fx, fy) {
+            var a = el.getBoundingClientRect(), b = inp.getBoundingClientRect();
+            hand.style.transform = 'translate(' + (a.left - b.left + a.width * fx) + 'px,' + (a.top - b.top + a.height * fy) + 'px)';
+        }
+        function intro() {
+            tm.forEach(clearTimeout); tm = [];
+            if (!on || cur !== 0) { inp.className = 'eng-in full'; return; }
+            inp.className = 'eng-in'; hand.style.transform = 'translate(' + inp.offsetWidth * .8 + 'px,' + inp.offsetHeight * .95 + 'px)';
+            var f = h.querySelector('.eng-f'), go = h.querySelector('.eng-go');
+            [[500, function () { inp.classList.add('cur'); at(f, .3, .34); }],
+             [1500, function () { inp.classList.add('foc', 'tap'); }],
+             [1850, function () { inp.classList.remove('tap'); inp.classList.add('menu'); }],
+             [2500, function () { at(h.querySelector('.pa'), .45, .5); }],
+             [3200, function () { inp.classList.add('hot', 'tap'); }],
+             [3550, function () { inp.classList.remove('tap', 'menu', 'hot'); inp.classList.add('full'); }],
+             [5600, function () { at(go, .6, .55); }],
+             [6600, function () { inp.classList.add('tap', 'press'); }],
+             [6950, function () { inp.classList.remove('tap', 'press'); inp.classList.add('gen'); }],
+             [7700, function () { inp.classList.add('g1'); }],
+             [8500, function () { inp.classList.add('g2'); }],
+             [9300, function () { inp.classList.add('g3'); }]
+            ].forEach(function (x) { tm.push(setTimeout(x[1], x[0])); });
+        }
         function show(i) {
             cur = i;
             tabs.forEach(function (b, k) { b.setAttribute('aria-selected', String(k === i)); b.tabIndex = k === i ? 0 : -1; panes[k].classList.toggle('on', k === i); });
             var b = tabs[i]; if (row.scrollWidth > row.clientWidth) row.scrollTo({ left: b.offsetLeft - 16, behavior: still ? 'auto' : 'smooth' });
-            clearTimeout(t); if (on) t = setTimeout(function () { show((cur + 1) % scenes.length); }, D);
+            clearTimeout(t); intro(); if (on) t = setTimeout(function () { show((cur + 1) % scenes.length); }, i ? D : D0);
         }
         function sync() {
             var want = seen && !held; pp.textContent = held ? 'Play' : 'Pause';
