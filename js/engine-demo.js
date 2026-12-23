@@ -32,7 +32,7 @@
             scenes.map(function (s, i) { return '<button type="button" role="tab" id="eng' + n + 't' + i + '" aria-controls="eng' + n + 'p' + i + '">' + s[0] + '<i></i></button>'; }).join('') + '</div><div class="eng-stage">' +
             scenes.map(function (s, i) { return '<div class="eng-sc" role="tabpanel" id="eng' + n + 'p' + i + '" aria-labelledby="eng' + n + 't' + i + '">' + s[1] + '</div>'; }).join('') + '</div></div>';
         var tabs = [].slice.call(h.querySelectorAll('.eng-tabs button')), panes = h.querySelectorAll('.eng-sc'), pp = h.querySelector('.eng-pp'), row = h.querySelector('.eng-tabs');
-        var cur = 0, on = false, seen = false, held = still, t, D = 4600, D0 = 10400, tm = [];
+        var cur = 0, on = false, seen = false, held = still, t, D = 3400, D0 = 5500, tm = [];
         h.style.setProperty('--d', D + 'ms'); tabs[0].style.setProperty('--d', D0 + 'ms');
         var inp = h.querySelector('.eng-in'), hand = h.querySelector('.eng-cur');
         /* First screen: point at the field, right-click, paste, then press the button. */
@@ -45,18 +45,18 @@
             if (!on || cur !== 0) { inp.className = 'eng-in full'; return; }
             inp.className = 'eng-in'; hand.style.transform = 'translate(' + inp.offsetWidth * .8 + 'px,' + inp.offsetHeight * .95 + 'px)';
             var f = h.querySelector('.eng-f'), go = h.querySelector('.eng-go');
-            [[500, function () { inp.classList.add('cur'); at(f, .3, .34); }],
-             [1500, function () { inp.classList.add('foc', 'tap'); }],
-             [1850, function () { inp.classList.remove('tap'); inp.classList.add('menu'); }],
-             [2500, function () { at(h.querySelector('.pa'), .45, .5); }],
-             [3200, function () { inp.classList.add('hot', 'tap'); }],
-             [3550, function () { inp.classList.remove('tap', 'menu', 'hot'); inp.classList.add('full'); }],
-             [5600, function () { at(go, .6, .55); }],
-             [6600, function () { inp.classList.add('tap', 'press'); }],
-             [6950, function () { inp.classList.remove('tap', 'press'); inp.classList.add('gen'); }],
-             [7700, function () { inp.classList.add('g1'); }],
-             [8500, function () { inp.classList.add('g2'); }],
-             [9300, function () { inp.classList.add('g3'); }]
+            [[250, function () { inp.classList.add('cur'); at(f, .3, .34); }],
+             [800, function () { inp.classList.add('foc', 'tap'); }],
+             [1000, function () { inp.classList.remove('tap'); inp.classList.add('menu'); }],
+             [1300, function () { at(h.querySelector('.pa'), .45, .5); }],
+             [1750, function () { inp.classList.add('hot', 'tap'); }],
+             [1950, function () { inp.classList.remove('tap', 'menu', 'hot'); inp.classList.add('full'); }],
+             [2900, function () { at(go, .6, .55); }],
+             [3400, function () { inp.classList.add('tap', 'press'); }],
+             [3650, function () { inp.classList.remove('tap', 'press'); inp.classList.add('gen'); }],
+             [4000, function () { inp.classList.add('g1'); }],
+             [4400, function () { inp.classList.add('g2'); }],
+             [4800, function () { inp.classList.add('g3'); }]
             ].forEach(function (x) { tm.push(setTimeout(x[1], x[0])); });
         }
         function show(i) {
