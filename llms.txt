@@ -66,6 +66,11 @@ Six-month term. Hours reset monthly. Builds are quoted separately.
 
 URL: https://jsalinas.org/services/fractional-caio.html
 
+### Client CRM
+A client CRM for solopreneurs and consultants, set up in the client's own Claude and Google accounts. Each weeknight, Claude reads new client email and updates clients, projects, and next steps, and it leaves a question for the owner when something is unclear. It does not send email. Needs a computer that is awake with the Claude app open. Quoted after the free call.
+
+URL: https://jsalinas.org/client-crm/
+
 ### Marketing Engine
 A custom AI tool set up for one business. It turns a draft into a newsletter, branded graphics, and social posts, and a person reviews and approves everything before it goes out. One-time setup price: $5,500.
 

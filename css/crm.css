@@ -1,0 +1,77 @@
+/* Client CRM demo window. Shares the demo frame in engine.css. Every client shown is made up. */
+.eng.crm{--t:#8B3A2A;--sd:#D4956A;--tn:#E8CFC4;--ink:#2D1810}
+.crm .eng-stage{background:#FDF5F0}
+main .eng.crm .cr-t{font:700 1.12rem/1.3 Inter,sans-serif;color:var(--navy);margin:0 0 12px}
+/* overnight */
+.cr-n{max-width:760px;margin:0 auto}
+.cr-n li,.cr-n ul{list-style:none;margin:0;padding:0}
+.cr-n li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;margin-bottom:12px}
+.cr-m,.cr-d{border-radius:11px;padding:13px 16px;font-size:.96rem;line-height:1.45;background:#fff;border:1px solid var(--line);color:#3B4660}
+.cr-m small{display:block;font-size:.86rem;color:#5B6478;margin-bottom:3px}
+.cr-d{border:1px solid var(--navy);border-left-width:6px;color:var(--navy)}
+.cr-d b{display:block;font-weight:700}
+.cr-d.ask{border-color:var(--sd)}
+/* home */
+.cr-k{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:16px}
+.cr-k div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px;font-size:.9rem;line-height:1.35;color:#4A5470}
+.cr-k b{display:block;font-size:1.6rem;line-height:1.15;font-weight:800;color:var(--navy);letter-spacing:-.02em}
+.cr-k .on{background:var(--t);border-color:var(--t);color:#fff}.cr-k .on b{color:#fff}
+.cr-l{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 18px 4px}.cr-l ul{list-style:none;margin:0;padding:0}
+.cr-l li{display:flex;align-items:center;gap:13px;padding:11px 0;border-top:1px solid var(--line);font-size:1rem;color:var(--navy);line-height:1.35}
+.cr-l li>i{flex:none;width:20px;height:20px;border:2px solid #7A8398;border-radius:50%}
+.cr-l li>span{min-width:0}.cr-l small{display:block;font-size:.88rem;color:#5B6478}
+.cr-l em{margin-left:auto;flex:none;font-style:normal;font-weight:600;font-size:.88rem;padding:5px 10px;border-radius:7px;color:var(--navy)}
+.cr-l .late{background:var(--t);color:#fff}.cr-l .tod{background:var(--tn)}
+/* pipeline */
+.cr-b{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;height:100%}
+.cr-c{background:#F0E1D8;border-radius:12px;overflow:hidden}
+main .eng.crm .cr-h{padding:11px 14px;font:700 1rem/1.2 Inter,sans-serif;color:#fff;background:var(--navy);margin:0}
+main .eng.crm .l .cr-h{background:var(--sd);color:var(--ink)}main .eng.crm .p .cr-h{background:var(--t)}
+.cr-w{padding:10px;display:grid;gap:10px}
+.cr-x{background:#fff;border-radius:10px;padding:12px 13px;font-size:.92rem;line-height:1.4;color:#4A5470;box-shadow:0 1px 3px rgba(26,43,91,.12)}
+.cr-x b{display:block;font-size:.98rem;color:var(--navy);line-height:1.3}.cr-x u{display:block;text-decoration:none;font-weight:700;color:var(--navy);margin-top:5px}
+.cr-x.mv{position:relative;z-index:2}
+.eng.run .on .cr-x.mv{animation:crmv 1.5s .9s cubic-bezier(.45,.05,.2,1) backwards}
+@keyframes crmv{0%{transform:translateX(calc(-100% - 34px))}18%{transform:translateX(calc(-100% - 34px)) rotate(-2deg) scale(1.03);box-shadow:0 16px 30px -8px rgba(26,43,91,.4)}82%{transform:translateX(0) rotate(-2deg) scale(1.03);box-shadow:0 16px 30px -8px rgba(26,43,91,.4)}100%{transform:none}}
+/* projects */
+.cr-p{display:grid;gap:12px;max-width:700px;margin:0 auto}
+.cr-p>div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:15px 18px;font-size:.94rem;line-height:1.45;color:#4A5470}
+.cr-p b{display:flex;justify-content:space-between;gap:14px;font-size:1.03rem;color:var(--navy)}
+.cr-g{height:10px;border-radius:5px;background:var(--tn);margin:10px 0 8px;overflow:hidden}
+.cr-g i{display:block;height:100%;width:var(--w);background:#C4563A;border-radius:5px}
+.eng.run .on .cr-g i{animation:crg 1.1s .5s cubic-bezier(.2,.8,.3,1) backwards}
+@keyframes crg{from{width:0}}
+/* question */
+.cr-q{max-width:600px;margin:0 auto}
+.cr-q .bx{background:#fff;border:1px solid var(--line);border-left:6px solid var(--sd);border-radius:12px;padding:20px 22px}
+.cr-q .bx p{font-size:1.14rem;font-weight:600;line-height:1.45;color:var(--navy)}
+.cr-q .bx small{display:block;margin:6px 0 16px;font-size:.92rem;color:#5B6478}
+.cr-a{display:flex;flex-wrap:wrap;gap:10px}
+.cr-a span{padding:10px 16px;border-radius:9px;border:1px solid #8A93A6;font-size:.96rem;color:var(--navy);background:#fff;flex:1 1 220px}
+.cr-a .y{flex:none;font-weight:600;background:var(--navy);border-color:var(--navy);color:#fff}
+main .crm .fin{margin-top:18px;font-size:1rem;line-height:1.6;color:#4A5470}
+@media(max-width:640px){
+  .cr-n li{grid-template-columns:minmax(0,1fr);gap:0;margin-bottom:12px}
+  .cr-m{border-radius:11px 11px 0 0;border-bottom:0;padding:9px 13px;font-size:.92rem;line-height:1.38}
+  .cr-d{border-radius:0 0 11px 11px;padding:9px 13px;font-size:.92rem;line-height:1.38}
+  .cr-k{gap:8px}.cr-k div{padding:10px;font-size:.84rem}.cr-k b{font-size:1.2rem}
+  .cr-l{padding:14px 14px 2px}.cr-l li{gap:10px;font-size:.95rem}
+  .cr-b{grid-template-columns:minmax(0,1fr);height:auto;gap:9px}main .eng.crm .cr-h{padding:7px 12px;font-size:.92rem}.cr-w{padding:6px;gap:6px}
+  .cr-x{position:relative;padding:7px 11px;font-size:.88rem;line-height:1.35}.cr-x b{font-size:.94rem;padding-right:60px}.cr-x u{position:absolute;right:11px;top:7px;margin:0}
+  @keyframes crmv{0%{transform:translateY(-104px)}18%{transform:translateY(-104px) scale(1.02)}82%{transform:none}100%{transform:none}}
+}
+/* Homepage: the two featured builds, with one demo window for both */
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(1.25rem,3vw,2rem);margin-top:2.25rem}
+.two>div{border:1px solid var(--line);border-radius:var(--r);padding:clamp(1.4rem,2.6vw,2rem);display:flex;flex-direction:column;scroll-margin-top:84px}
+.s-sec .two h3{font:700 clamp(1.6rem,2.7vw,2.05rem)/1.15 var(--serif);letter-spacing:-.015em;margin:0 0 .7rem;text-wrap:balance}
+.two .s-act{margin-top:auto;padding-top:1.4rem}
+.dsw{display:inline-flex;gap:4px;padding:4px;margin-top:2.5rem;border:1px solid #CDBFB6;border-radius:12px;background:#FBF8F6;scroll-margin-top:84px}
+.dsw button{min-height:44px;padding:0 18px;border:0;border-radius:9px;background:none;color:var(--navy);font:600 1rem Inter,sans-serif;cursor:pointer}
+.dsw button[aria-pressed=true]{background:var(--navy);color:#fff}
+.dsw button:focus-visible{outline:3px solid #3A5FC8;outline-offset:2px}
+.dsw~div .eng{margin-top:1rem}
+@media(max-width:860px){.two{grid-template-columns:minmax(0,1fr)}.dsw{display:flex}.dsw button{flex:1;padding:0 8px}}
+@media(max-width:640px){.crm .eng-stage{height:580px}.crm .eng-sc{padding:18px 14px}.cr-n li{margin-bottom:9px}main .eng.crm .cr-t{margin-bottom:9px}}
+@media(max-width:350px){.crm .eng-stage{height:620px}}
+.crm .eng-top button,.crm .eng-tabs button{min-height:44px}
+@media(max-width:640px){.s-hero .s-act .s-btn{width:100%}}
