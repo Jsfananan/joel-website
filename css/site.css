@@ -419,3 +419,14 @@ main .cl-cap{font-size:.94rem;margin:1.6rem 0 0;text-align:center}
 
 main :focus-visible{outline-color:#9A5A3F}
 main .s-navy :focus-visible{outline-color:#F4C4B0}
+
+/* path picker */
+.pp-q{margin-top:2rem}.pp-b{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:.9rem}
+.pp-b button{font:600 1.02rem/1.35 Inter,sans-serif;color:var(--navy);background:#fff;border:2px solid #DCC9BD;border-radius:12px;min-height:52px;padding:.75rem 1.2rem;cursor:pointer;text-align:left}
+.pp-b button:hover{border-color:var(--navy)}.pp-b button[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}
+.pp-b button:focus-visible{outline:3px solid var(--peach-dark);outline-offset:3px}
+.pp-out{display:grid;grid-template-columns:minmax(0,1.5fr) auto;gap:1.5rem clamp(1.5rem,5vw,4rem);align-items:center;margin-top:2.25rem;background:#fff;border:2px solid var(--navy);border-radius:var(--r);padding:clamp(1.4rem,3vw,2.1rem)}
+.pp-out[hidden],.pp-q[hidden]{display:none}
+.pp-out h3{font:700 clamp(1.7rem,3vw,2.2rem)/1.15 'Crimson Text',Georgia,serif;margin:0 0 .35rem}.pp-out p{margin:0}.s-sec .pp-k{font-weight:700;color:var(--accent);margin-bottom:.4rem}.s-sec .pp-p{font-weight:700;color:var(--navy);font-size:1.12rem;margin-bottom:.6rem}
+.pp-go{display:flex;flex-direction:column;align-items:flex-start;gap:.9rem}
+@media(max-width:760px){.pp-out{grid-template-columns:minmax(0,1fr)}.pp-b{flex-direction:column}.pp-b button{width:100%}}
