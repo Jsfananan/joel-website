@@ -8,7 +8,7 @@ var A={
  engine:{t:'The Marketing Engine',p:'$5,500 to set up',d:'Paste in a rough draft or a transcript, and it becomes a newsletter, graphics, and social posts for you to review.',u:'/marketing-engine/',l:'See the Marketing Engine'},
  advisor:{t:'The Advisor plan',p:'From $1,750 a month',d:'We set priorities with you each month and work on your setup in between.',u:'/services/fractional-caio.html#plans',l:'See what the plan includes'},
  org:{t:'Start with the free call',p:'Priced after we talk',d:'The right help depends on how your teams work, so we\'d rather hear about it first and then tell you what we\'d do.',u:'/ai-operations/',l:'See what we do'}};
-var X={'team|clients':'We set priorities with you each month and work on your setup in between. The Client CRM is included.',
+var X={'team|clients':'We set priorities with you each month and work on your setup in between. The Client CRM is included if it fits how you keep track of clients.',
  'solo|unsure':'We\'ll find the slow part of your week that costs you the most and start there, with a monthly meeting and work in between.',
  'team|unsure':'We\'ll find the task that costs your team the most time, then set priorities with you each month and work on your setup in between.'};
 /* note: [kind, before, after, x, y, tilt, depth], positions in % of the stage */
@@ -49,6 +49,7 @@ function go(n,focus){
 function result(){
  var k=choose(who,need),r=A[k],o=$('.pp-out');
  o.querySelector('h3').textContent=r.t;o.querySelector('.pp-p').textContent=r.p;o.querySelector('.pp-d').textContent=X[who+'|'+need]||r.d;
+ o.querySelector('.pp-alt').hidden=!(who==='solo'&&k==='engine');
  var a=o.querySelector('.pp-more');a.textContent=r.l;a.setAttribute('href',r.u);
  if(window.gtag)gtag('event','path_pick',{who:who,need:need,offer:k});
 }

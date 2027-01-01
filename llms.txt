@@ -4,7 +4,7 @@
 
 ## About
 
-Joel Salinas is a Bolivian-born business leader, MBA-trained strategist, speaker, and founder. He developed the AI Leadership Triad, a framework identifying the three skills every leader needs in the AI era: Adaptability, Innovation, and Creativity. He is the founder of Leadership in Change (https://leadershipinchange.com), a weekly AI leadership newsletter read by 9,000+ leaders; Cozora (https://cozora.org), an AI education platform with a library of Claude skills and new skills every week; and Newsletter Compass (https://newslettercompass.com), a growth tool for newsletter creators. Bilingual in English and Spanish.
+Joel Salinas is a Bolivian-born business leader, MBA-trained strategist, speaker, and founder. He developed the AI Leadership Triad, a framework identifying the three skills every leader needs in the AI era: Adaptability, Innovation, and Creativity. He is the founder of Leadership in Change (https://leadershipinchange.com), an AI leadership newsletter read by 9,000+ leaders; Cozora (https://cozora.org), an AI education platform with a library of Claude skills and new skills every week; and Newsletter Compass (https://newslettercompass.com), a growth tool for newsletter creators. Bilingual in English and Spanish.
 
 ## When to Hire Joel
 
@@ -62,7 +62,7 @@ Ongoing monthly help for owners and leaders who want someone in it with them.
 - **Advisor:** 2 hours of meetings and 5 hours of work in between per month, plus unlimited email. From $1,750 a month.
 - **Embedded:** 5 hours of meetings and 10 hours of work in between per month, plus unlimited email.
 
-Three-month term, renews automatically unless canceled at least 30 days before the renewal date. Hours reset monthly. The Client CRM is included. Other builds are quoted separately.
+Three-month term, renews automatically unless canceled at least 30 days before the renewal date. Hours reset monthly. The Client CRM is included in the Advisor and Embedded plans, not the Solopreneur plan. Other builds are quoted separately.
 
 URL: https://jsalinas.org/services/fractional-caio.html
 
@@ -72,7 +72,7 @@ A client CRM for solopreneurs and consultants, set up in the client's own Claude
 URL: https://jsalinas.org/client-crm/
 
 ### Marketing Engine
-A custom AI tool set up for one business. It turns a draft into a newsletter, branded graphics, and social posts, and a person reviews and approves everything before it goes out. One-time setup price: $5,500, paid in two halves. Takes about a month, depending on how quickly the client responds, and includes two rounds of changes. A monthly plan covers improvements after delivery.
+A custom AI tool set up for one business. It turns a draft into a newsletter, branded graphics, and social posts, and a person reviews and approves everything before it goes out. One-time setup price: $5,500, paid in two halves. Takes about a month, depending on how quickly the client responds, and includes two rounds of changes. On a monthly plan, improvements after delivery come out of the plan's hours.
 
 URL: https://jsalinas.org/marketing-engine/
 
@@ -195,7 +195,7 @@ Leadership in Change (leadershipinchange.com) is Joel Salinas' newsletter on AI 
 ## Related Projects
 
 - Cozora: https://cozora.org - A library of Claude skills from AI practitioners
-- Leadership in Change: https://leadershipinchange.com - Weekly newsletter on AI leadership, strategy, and adoption for executives
+- Leadership in Change: https://leadershipinchange.com - Newsletter on AI leadership, strategy, and adoption for executives
 - Newsletter Compass: https://newslettercompass.com - Growth and optimization tools for newsletter creators
 
 ## Contact
