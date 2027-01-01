@@ -39,7 +39,7 @@ A free 5-minute assessment at https://compass.jsalinas.org that maps where you s
 
 ## Services
 
-Monthly plans for a business with a team start at $1,750 a month. One-person businesses have a smaller plan. The Marketing Engine is $5,500 to set up. Other builds are quoted per project.
+Monthly plans for a business with a team start at $1,750 a month. One-person businesses have a smaller plan. The Client CRM is $2,500 one time, or included in a monthly plan. The Marketing Engine is $5,500 to set up. Other builds are quoted per project.
 
 ### The free call (three a month)
 A 30-minute conversation and the entry point to all other work. It covers what the client is actually trying to get to, where their biggest hurdles sit as an organization or as a leader, what their lowest-hanging fruit is, how that lines up with patterns Joel has seen across other organizations, and the first move he would make.
@@ -62,12 +62,12 @@ Ongoing monthly help for owners and leaders who want someone in it with them.
 - **Advisor:** 2 hours of meetings and 5 hours of work in between per month, plus unlimited email. From $1,750 a month.
 - **Embedded:** 5 hours of meetings and 10 hours of work in between per month, plus unlimited email.
 
-Six-month term. Hours reset monthly. Builds are quoted separately.
+Six-month term. Hours reset monthly. The Client CRM is included. Other builds are quoted separately.
 
 URL: https://jsalinas.org/services/fractional-caio.html
 
 ### Client CRM
-A client CRM for solopreneurs and consultants, set up in the client's own Claude and Google accounts. Each weeknight, Claude reads new client email and updates clients, projects, and next steps, and it leaves a question for the owner when something is unclear. It does not send email. Needs a computer that is awake with the Claude app open. Quoted after the free call.
+A client CRM for solopreneurs and consultants, set up in the client's own Claude and Google accounts. Each weeknight, Claude reads new client email and updates clients, projects, and next steps, and it leaves a question for the owner when something is unclear. It does not send email. Needs a computer that is awake with the Claude app open. $2,500 one time, or included in a monthly plan.
 
 URL: https://jsalinas.org/client-crm/
 
