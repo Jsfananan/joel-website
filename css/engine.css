@@ -4,7 +4,7 @@
 main .eng p,main .eng h3,main .eng h4{margin:0;color:inherit;font-family:Inter,sans-serif;letter-spacing:0;max-width:none}
 .eng-top{display:flex;align-items:center;gap:12px;padding:12px 18px;border-bottom:1px solid var(--line);font-size:.94rem}
 .eng-top b{font-weight:700}.eng-top span{color:var(--text-light)}
-.eng-top button{margin-left:auto;min-height:36px;padding:0 14px;border:1px solid #CDBFB6;border-radius:9px;background:#fff;color:var(--navy);font:600 .88rem Inter,sans-serif;cursor:pointer}
+.eng-top button{margin-left:auto;min-height:44px;padding:0 14px;border:1px solid #CDBFB6;border-radius:9px;background:#fff;color:var(--navy);font:600 .88rem Inter,sans-serif;cursor:pointer}
 .eng-body{display:grid;grid-template-columns:216px minmax(0,1fr)}
 .eng-tabs{border-right:1px solid var(--line);padding:14px 10px;display:flex;flex-direction:column;gap:4px;background:#FBF8F6}
 .eng-tabs button{position:relative;overflow:hidden;display:block;width:100%;text-align:left;padding:13px 14px;border:0;border-radius:10px;background:none;color:var(--text-light);font:500 .98rem/1.3 Inter,sans-serif;cursor:pointer}
@@ -104,3 +104,5 @@ main .eng .tr p{display:grid;grid-template-columns:46px minmax(0,1fr);font-size:
 .bk.sq,.bk.st{justify-content:flex-start;gap:.7em}.bk.sq svg{bottom:-26%}.bk.st svg{top:44%}
 @media(max-width:600px){.bk.sq em{display:none}.bk.st em{display:none}}
 @media(max-width:640px){.eng-tabs{flex-wrap:wrap;overflow:visible}.eng-tabs button{flex:1 1 30%;text-align:center;padding:12px 6px;font-size:.9rem}}
+
+.eng-sc:focus-visible{outline-offset:-4px}

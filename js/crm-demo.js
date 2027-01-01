@@ -11,11 +11,11 @@
             mail(1, 'Priya, Fernhill Studio', 'Sasha said you helped them. Do you have room for a team of six?', 'Added a new lead', 'With who referred them and a next step.') +
             mail(5, 'Omar, Cedar &amp; Rye Bakery', 'Signed agreement attached. When do we start?', 'Moved to Active', '$1,800 a month now counts.') +
             mail(9, 'Lee, Juniper Dental', 'Things are tight. Can we pick this up in the spring?', 'Asked you first', 'It wasn\'t clear, so it left you a question.', 1) + '</ul></div>'],
-        ['Your day', '<div class="cr-k"><div class="on in"><b>$7,650</b>a month from active clients</div><div class="in" style="--i:1"><b>$2,200</b>a month in open proposals</div><div class="in" style="--i:2"><b>4</b>open projects</div></div>' +
+        ['Your day', '<div class="cr-k"><div class="on in"><b>$7,650</b>a month from active clients</div><div class="in" style="--i:1"><b>$2,200</b>a month in open proposals</div><div class="in" style="--i:2"><b>3</b>open projects</div></div>' +
             '<div class="cr-l in" style="--i:3"><p class="cr-t">Next steps</p><ul>' + row(4, 'late', 'Send the new intake checklist', 'Alder Street Physio', 'Late') + row(5, 'tod', 'Review the holiday sales numbers', 'Tidewater Books', 'Today') + row(6, '', 'Share the draft hiring plan', 'Copperline Coffee', 'Saturday') + '</ul></div>'],
         ['Pipeline', '<div class="cr-b"><div class="cr-c l"><p class="cr-h">Lead</p><div class="cr-w">' + card('Fernhill Studio', 'Reply with two times for a call') + card('Bright Harbor Tutoring', 'Call to learn what they need') + '</div></div>' +
             '<div class="cr-c p"><p class="cr-h">Proposal</p><div class="cr-w">' + card('Juniper Dental', 'Answer the question about timing', '$2,200') + '</div></div>' +
-            '<div class="cr-c"><p class="cr-h">Active</p><div class="cr-w">' + card('Cedar &amp; Rye Bakery', 'Book the kickoff call', '$1,800', 'mv') + card('Tidewater Books', 'Review the sales numbers', '$1,500') + '</div></div></div>'],
+            '<div class="cr-c"><p class="cr-h">Active</p><div class="cr-w">' + card('Cedar &amp; Rye Bakery', 'Book the kickoff call', '$1,800', 'mv') + card('Tidewater Books', 'Review the sales numbers', '$1,500') + card('Alder Street Physio', 'Send the new intake checklist', '$2,400') + card('Copperline Coffee', 'Share the draft hiring plan', '$1,950') + '</div></div></div>'],
         ['Projects', '<div class="cr-p"><div class="in"><b>Second shop opening plan <span>60%</span></b>Copperline Coffee<div class="cr-g"><i style="--w:60%"></i></div>3 of 5 steps finished. Next is the hiring plan.</div>' +
             '<div class="in" style="--i:1"><b>One intake process for three locations <span>50%</span></b>Alder Street Physio<div class="cr-g"><i style="--w:50%"></i></div>2 of 4 steps finished. Next is the trial week.</div>' +
             '<div class="in" style="--i:2"><b>Holiday sales review <span>Waiting</span></b>Tidewater Books. Sasha is sending the December numbers.</div></div>'],
@@ -26,7 +26,7 @@
         h.className = 'eng crm'; h.setAttribute('role', 'group'); h.setAttribute('aria-label', 'Client CRM demo with made-up clients');
         h.innerHTML = '<div class="eng-top"><b>Client CRM</b><span>Riley\'s clients</span><button type="button" class="eng-pp">Pause</button></div><div class="eng-body"><div class="eng-tabs" role="tablist" aria-label="Client CRM screens">' +
             scenes.map(function (s, i) { return '<button type="button" role="tab" id="crm' + n + 't' + i + '" aria-controls="crm' + n + 'p' + i + '">' + s[0] + '<i></i></button>'; }).join('') + '</div><div class="eng-stage">' +
-            scenes.map(function (s, i) { return '<div class="eng-sc" role="tabpanel" id="crm' + n + 'p' + i + '" aria-labelledby="crm' + n + 't' + i + '">' + s[1] + '</div>'; }).join('') + '</div></div>';
+            scenes.map(function (s, i) { return '<div class="eng-sc" role="tabpanel" tabindex="0" id="crm' + n + 'p' + i + '" aria-labelledby="crm' + n + 't' + i + '">' + s[1] + '</div>'; }).join('') + '</div></div>';
         var tabs = [].slice.call(h.querySelectorAll('.eng-tabs button')), panes = h.querySelectorAll('.eng-sc'), pp = h.querySelector('.eng-pp'), row = h.querySelector('.eng-tabs');
         var cur = 0, on = false, seen = false, held = still, t, D = 4400, D0 = 7000;
         h.style.setProperty('--d', D + 'ms'); tabs[0].style.setProperty('--d', D0 + 'ms');

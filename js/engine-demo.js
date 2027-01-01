@@ -30,7 +30,7 @@
         h.className = 'eng'; h.setAttribute('role', 'group'); h.setAttribute('aria-label', 'Marketing Engine demo with an example bike shop');
         h.innerHTML = '<div class="eng-top"><b>Marketing Engine</b><span>' + shop + '</span><button type="button" class="eng-pp">Pause</button></div><div class="eng-body"><div class="eng-tabs" role="tablist">' +
             scenes.map(function (s, i) { return '<button type="button" role="tab" id="eng' + n + 't' + i + '" aria-controls="eng' + n + 'p' + i + '">' + s[0] + '<i></i></button>'; }).join('') + '</div><div class="eng-stage">' +
-            scenes.map(function (s, i) { return '<div class="eng-sc" role="tabpanel" id="eng' + n + 'p' + i + '" aria-labelledby="eng' + n + 't' + i + '">' + s[1] + '</div>'; }).join('') + '</div></div>';
+            scenes.map(function (s, i) { return '<div class="eng-sc" role="tabpanel" tabindex="0" id="eng' + n + 'p' + i + '" aria-labelledby="eng' + n + 't' + i + '">' + s[1] + '</div>'; }).join('') + '</div></div>';
         var tabs = [].slice.call(h.querySelectorAll('.eng-tabs button')), panes = h.querySelectorAll('.eng-sc'), pp = h.querySelector('.eng-pp'), row = h.querySelector('.eng-tabs');
         var cur = 0, on = false, seen = false, held = still, t, D = 3400, D0 = 5500, tm = [];
         h.style.setProperty('--d', D + 'ms'); tabs[0].style.setProperty('--d', D0 + 'ms');
