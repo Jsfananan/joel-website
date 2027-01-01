@@ -1,4 +1,5 @@
-/* Homepage path picker: two taps, one recommendation. Nothing is stored or sent except an anonymous analytics event. */
+/* Homepage path picker: two taps sort a messy week into one recommendation.
+   Answers stay on the page; the only thing recorded is an anonymous analytics event. */
 (function(){
 var root=document.querySelector('[data-path]');if(!root)return;
 var A={
@@ -10,24 +11,62 @@ var A={
 var X={'team|clients':'We set priorities with you each month and work on your setup in between. The Client CRM is included.',
  'solo|unsure':'We\'ll find the slow part of your week that costs you the most and start there, with a monthly meeting and work in between.',
  'team|unsure':'We\'ll find the task that costs your team the most time, then set priorities with you each month and work on your setup in between.'};
+/* note: [kind, before, after, x, y, tilt, depth], positions in % of the stage */
+var N=[['clients','Reply to Dana','On today\'s list',23,15,-7,1.2],['marketing','Write the newsletter','Draft ready to review',72,11,5,.7],['ops','Onboard the new hire','Checklist drafted',79,36,-4,1.4],
+ ['marketing','Make the graphics','Ready to review',20,41,6,.8],['ops','Write the proposal','First draft ready',25,66,-5,1.3],['clients','Did Birch & Co. sign?','Marked as signed',77,63,7,.9],
+ ['marketing','Post on LinkedIn','Posts drafted',50,78,-3,1.1],['clients','Priya wants a quote','Added as a lead',21,91,4,.6],['ops','Monthly report','First draft ready',80,89,-6,1]];
+/* phone positions for the six notes shown there */
+var S=[[24,11],[73,17],[31,93],[26,31],[25,73],[74,78]];
 function choose(w,n){if(n==='marketing')return'engine';if(w==='org')return'org';if(w==='team')return'advisor';return n==='clients'?'crm':'solo';}
-var who='',need='',q2=root.querySelector('.pp-2'),out=root.querySelector('.pp-out');
-function show(){
- if(!who||!need)return;
- var k=choose(who,need),r=A[k];
- out.querySelector('h3').textContent=r.t;out.querySelector('.pp-p').textContent=r.p;
- out.querySelector('.pp-d').textContent=X[who+'|'+need]||r.d;
- var a=out.querySelector('.s-link');a.textContent=r.l;a.setAttribute('href',r.u);
- out.hidden=false;
+var $=function(s){return root.querySelector(s);},all=function(s){return[].slice.call(root.querySelectorAll(s));};
+var card=$('.pp-in'),stage=$('.pp-stage'),who='',need='',step=1,still=matchMedia('(prefers-reduced-motion: reduce)').matches,timer;
+N.forEach(function(n,i){
+ var e=document.createElement('div');e.className='pp-n'+(i>5?' far':'');
+ var f=document.createElement('i'),b=document.createElement('b'),s=document.createElement('span');
+ b.textContent=n[1];s.textContent=n[2];f.appendChild(b);f.appendChild(s);e.appendChild(f);f.style.animationDelay=(-i*.9)+'s';stage.appendChild(e);n.el=e;});
+function place(){
+ var k=0,slim=innerWidth<=900;
+ N.forEach(function(n,i){
+  var s=n.el.style,c=n.el.classList,x=slim&&S[i]?S[i][0]:n[3],y=slim&&S[i]?S[i][1]:n[4],r=n[5],mine=step===3&&n[0]===need,pick=step===3&&need==='unsure'&&i===4;
+  c.toggle('tidy',mine);c.toggle('pick',pick);c.toggle('away',step===3&&!mine&&!pick);
+  if(mine){x=50;y=slim?35+k*26:42+k*21;r=0;s.transitionDelay=(.12*k)+'s';k++;}
+  else if(pick){x=50;y=62;r=0;s.transitionDelay='.1s';}
+  else s.transitionDelay='0s';
+  s.setProperty('--x',x);s.setProperty('--y',y);s.setProperty('--r',r+'deg');s.setProperty('--d',n[6]);});
+ stage.setAttribute('data-who',who);stage.setAttribute('data-step',step);
+ $('.pp-me em').textContent=step===3?(need==='unsure'?'We\'d start here':'Sorted'):who?({solo:'You',team:'You and your team',org:'You and your teams'})[who]:'Your week';
+}
+function go(n,focus){
+ step=n;
+ all('.pp-s').forEach(function(p,i){var on=i===n-1;p.classList.toggle('on',on);p.classList.toggle('past',i<n-1);p.inert=!on;});
+ card.style.setProperty('--p',n===3?1:n===2?.5:.06);
+ $('.pp-c').textContent=n===3?'Your starting point':'Question '+n+' of 2';
+ $('.pp-back').hidden=n===1;
+ place();
+ if(focus){var h=$('.pp-s.on h3');h.focus({preventScroll:true});
+  var t=card.getBoundingClientRect().top;if(innerWidth<900&&(t<0||t>innerHeight*.4))scrollTo({top:t+scrollY-80,behavior:still?'instant':'smooth'});}
+}
+function result(){
+ var k=choose(who,need),r=A[k],o=$('.pp-out');
+ o.querySelector('h3').textContent=r.t;o.querySelector('.pp-p').textContent=r.p;o.querySelector('.pp-d').textContent=X[who+'|'+need]||r.d;
+ var a=o.querySelector('.pp-more');a.textContent=r.l;a.setAttribute('href',r.u);
  if(window.gtag)gtag('event','path_pick',{who:who,need:need,offer:k});
 }
 root.addEventListener('click',function(e){
+ if(e.target.closest('.pp-back')){clearTimeout(timer);go(step-1,true);return;}
  var b=e.target.closest('button[data-v]');if(!b)return;
- var g=b.closest('[data-q]');
+ var g=b.closest('[data-q]'),q=g.getAttribute('data-q'),v=b.getAttribute('data-v');
  g.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',String(x===b));});
- if(g.getAttribute('data-q')==='who'){who=b.getAttribute('data-v');q2.hidden=false;}else need=b.getAttribute('data-v');
- show();
- var t=!need?q2:out,box=t.getBoundingClientRect();
- if(box.bottom>innerHeight-90)t.scrollIntoView({block:innerWidth<700?'center':'nearest',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});
+ if(q==='who')who=v;else{need=v;result();}
+ place();clearTimeout(timer);
+ timer=setTimeout(function(){go(q==='who'?2:3,true);},still?0:280);
 });
+if(!still&&matchMedia('(hover:hover)').matches)card.addEventListener('pointermove',function(e){
+ var r=card.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;
+ stage.style.setProperty('--px',(x-.5).toFixed(3));stage.style.setProperty('--py',(y-.5).toFixed(3));
+ var b=e.target.closest('button[data-v]');if(b){var q=b.getBoundingClientRect();b.style.setProperty('--mx',(e.clientX-q.left)+'px');b.style.setProperty('--my',(e.clientY-q.top)+'px');}
+});
+/* only float while on screen */
+if('IntersectionObserver'in window)new IntersectionObserver(function(v){stage.classList.toggle('live',v[0].isIntersecting);}).observe(stage);else stage.classList.add('live');
+addEventListener('resize',place);go(1);
 })();
