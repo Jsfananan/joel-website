@@ -84,7 +84,7 @@
         ];
         var tabs = box.querySelector('.ty-p'), ty = box.querySelector('.ty'), h = box.querySelector('input'), lab = box.querySelector('.ty-h label span'), yr = box.querySelector('.ty-h strong'), yt = box.querySelector('.ty-h p span'), cur = 0;
         var hours = function () {
-            var n = +h.value; lab.textContent = 'How many hours a week do you spend on ' + T[cur][1] + '? ' + n;
+            var n = +h.value; lab.textContent = 'Hours a week you spend on ' + T[cur][1] + ': ' + n;
             yr.textContent = (n * 52).toLocaleString('en-US') + ' hours a year'; yt.textContent = 'on ' + T[cur][1] + ' alone';
             h.setAttribute('aria-valuetext', n + (n === 1 ? ' hour' : ' hours') + ' a week, ' + n * 52 + ' a year');
         };
@@ -99,6 +99,7 @@
         };
         T.forEach(function (t, i) { var b = document.createElement('button'); b.type = 'button'; b.textContent = t[0]; b.addEventListener('click', function () { pick(i, true); }); tabs.appendChild(b); });
         h.addEventListener('input', hours);
+        document.addEventListener('path:need', function (e) { var k = { clients: 4, marketing: 5, ops: 1 }[e.detail]; if (k !== undefined) pick(k); });
         /* Hold the tallest task's height so the slider doesn't jump when the task changes. */
         var fit = function () { var c = cur, m = 0; ty.children[2].style.minHeight = ''; T.forEach(function (t, i) { pick(i); m = Math.max(m, ty.children[2].offsetHeight); }); ty.children[2].style.minHeight = m + 'px'; pick(c); };
         var wide = 0, again = function () { if (innerWidth !== wide) { wide = innerWidth; fit(); } };
