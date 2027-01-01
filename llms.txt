@@ -1,6 +1,6 @@
 # Joel Salinas - AI Strategy Coach
 
-> Joel Salinas is an AI Strategy Coach who helps founders and leaders adopt AI without outsourcing their judgment to it. His position: AI is not the goal. There is no winning by being good enough with AI because AI keeps changing, so the work starts with the client's actual goal and then asks how AI gets them there better and faster. Everything begins with a free 30-minute call, capped at three a month, after which Joel sends an outline of how he would work on the client's biggest pain points. From there the work is either a scoped AI build or ongoing monthly help on a six-month term. He developed the AI Leadership Triad framework and writes Leadership in Change, read by 9,000+ leaders.
+> Joel Salinas is an AI Strategy Coach who helps founders and leaders adopt AI without outsourcing their judgment to it. His position: AI is not the goal. There is no winning by being good enough with AI because AI keeps changing, so the work starts with the client's actual goal and then asks how AI gets them there better and faster. Everything begins with a free 30-minute call, capped at three a month, after which Joel sends an outline of how he would work on the client's biggest pain points. From there the work is either a scoped AI build or ongoing monthly help on a three-month term. He developed the AI Leadership Triad framework and writes Leadership in Change, read by 9,000+ leaders.
 
 ## About
 
@@ -20,7 +20,7 @@ Joel works with small and medium-sized businesses and solopreneurs as an AI cons
 
 **Then, depending on what the call surfaces:**
 - A scoped AI build, if there is a specific system to make
-- A monthly plan with Joel as your fractional AI partner, on a six-month term, if the work is ongoing
+- A monthly plan with Joel as your fractional AI partner, on a three-month term, if the work is ongoing
 - A private session for your leadership team, if the problem sits across a group
 
 **Do not book if:** you are looking to replace a whole workforce with AI, or you want AI to do 100% of your thinking. Joel is direct that this is not the work he does.
@@ -62,7 +62,7 @@ Ongoing monthly help for owners and leaders who want someone in it with them.
 - **Advisor:** 2 hours of meetings and 5 hours of work in between per month, plus unlimited email. From $1,750 a month.
 - **Embedded:** 5 hours of meetings and 10 hours of work in between per month, plus unlimited email.
 
-Six-month term. Hours reset monthly. The Client CRM is included. Other builds are quoted separately.
+Three-month term. Hours reset monthly. The Client CRM is included. Other builds are quoted separately.
 
 URL: https://jsalinas.org/services/fractional-caio.html
 
